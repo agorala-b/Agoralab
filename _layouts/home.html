@@ -268,11 +268,10 @@ layout: default
             <div class="sec-num"><b>03</b> / Members</div>
             <h2 class="sec-title"><span class="squiggle">Who we are</span></h2>
         </div>
-        {% assign total = 0 %}{% for p in site.people %}{% if p.role_group != 'Alumni' %}{% assign total = total | plus: 1 %}{% endif %}{% endfor %}
-        <div class="bg-wrap">
+                <div class="bg-wrap">
             <div class="bg-lead">
-                <p class="bg-big"><b>{{ total }}</b> current members<br>from <b>{{ site.data.background | size }}</b> backgrounds</p>
-                <p class="bg-sub">Computing, business, finance and language, all in one lab. Percent of current members by academic background.</p>
+                <p class="bg-big"><b>Multidisciplinary</b> members,<br>one shared lab</p>
+                <p class="bg-sub">Computing, business, finance and language, all in one lab. Share of current members by academic background.</p>
                 <a href="{{ '/people.html' | relative_url }}" class="btn">Meet our people <span aria-hidden="true">&rarr;</span></a>
             </div>
             <div class="bg-chart">
@@ -280,7 +279,7 @@ layout: default
                     {% for b in site.data.background %}<span style="--w:{{ b.percent }}; --c:var({{ b.color }})" title="{{ b.name }} {{ b.percent }}%"><i>{{ b.percent }}%</i></span>{% endfor %}
                 </div>
                 <ul class="bg-list">
-                    {% for b in site.data.background %}<li style="--c:var({{ b.color }})"><span class="bg-dot"></span><span class="bg-name">{{ b.name }}</span><span class="bg-pct">{{ b.percent }}%</span><span class="bg-ppl">{{ b.count }} {% if b.count == 1 %}person{% else %}people{% endif %}</span></li>{% endfor %}
+                    {% for b in site.data.background %}<li style="--c:var({{ b.color }})"><span class="bg-dot"></span><span class="bg-name">{{ b.name }}</span><span class="bg-pct">{{ b.percent }}%</span></li>{% endfor %}
                 </ul>
             </div>
         </div>
@@ -347,31 +346,6 @@ layout: default
     </div>
 </section>
 
-<!-- 04 COLLABORATORS -->
-<section class="section" style="padding-top:0">
-    <div class="wrap">
-        <div class="sec-head">
-            <div class="sec-num"><b>06</b> / Partners</div>
-            <h2 class="sec-title"><span class="squiggle">Collaborators</span></h2>
-        </div>
-        <div class="grid-12">
-            <div class="rail" aria-hidden="true">
-                <i class="deco deco-heart deco--static" style="--s:52px;--r:-10deg"></i>
-                <span class="note">good friends!</span>
-                <i class="deco deco-flower deco--static" style="--s:64px;--r:10deg"></i>
-            </div>
-            <div class="partners">
-                {% for partner in site.data.partners %}
-                <figure class="partner">
-                    <div class="partner-logo"><img src="{{ partner.logo | relative_url }}" alt="{{ partner.name }}" loading="lazy"></div>
-                    <figcaption>{{ partner.name }}</figcaption>
-                </figure>
-                {% endfor %}
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- 07 COLLAB -->
 <section class="section collab-sec" id="collaborate" style="padding-top:0">
     <div class="wrap">
@@ -406,6 +380,31 @@ layout: default
 <path transform="translate(96 22) scale(.55)" d="M0 22 C-26 4 -24 -14 -10 -14 C-4 -14 0 -9 0 -5 C0 -9 4 -14 10 -14 C24 -14 26 4 0 22Z" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
 <path d="M14 24 Q20 14 28 24 M176 26 q8 -10 16 0" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><path d="M180 118 l4 -9 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4z" fill="#D3C7F3" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
 </svg></div>
+        </div>
+    </div>
+</section>
+
+<!-- 04 COLLABORATORS -->
+<section class="section" style="padding-top:0">
+    <div class="wrap">
+        <div class="sec-head">
+            <div class="sec-num"><b>06</b> / Partners</div>
+            <h2 class="sec-title"><span class="squiggle">Collaborators</span></h2>
+        </div>
+        <div class="grid-12">
+            <div class="rail" aria-hidden="true">
+                <i class="deco deco-heart deco--static" style="--s:52px;--r:-10deg"></i>
+                <span class="note">good friends!</span>
+                <i class="deco deco-flower deco--static" style="--s:64px;--r:10deg"></i>
+            </div>
+            <div class="partners">
+                {% for partner in site.data.partners %}
+                <figure class="partner">
+                    <div class="partner-logo"><img src="{{ partner.logo | relative_url }}" alt="{{ partner.name }}" loading="lazy"></div>
+                    <figcaption>{{ partner.name }}</figcaption>
+                </figure>
+                {% endfor %}
+            </div>
         </div>
     </div>
 </section>

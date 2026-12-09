@@ -10,7 +10,7 @@ educations:
   year: 2028
 email: 24071103@vnu.edu.vn
 github: null
-job_title: UnderGraduate Student
+job_title: Ex-intern
 layout: person
 linkedin: null
 order: 10
