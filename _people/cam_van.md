@@ -16,7 +16,7 @@ linkedin: null
 order: 10
 photo: /assets/images/people/cam_van.jpg
 publications: []
-role_group: Interns
+role_group: Alumni
 scholar: null
 title: Duong Thi Cam van
 ---

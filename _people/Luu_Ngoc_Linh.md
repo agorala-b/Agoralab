@@ -14,7 +14,8 @@ linkedin: https://www.linkedin.com/in/linh-l%C6%B0u-0a35533b0/
 photo: /assets/images/people/luu_linh.jpg
 publications:
   - 
-role_group: Interns
+role_group: Alumni
+order: 10
 scholar: null
 work_experience:
   - title: 

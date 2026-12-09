@@ -1,0 +1,42 @@
+---
+layout: default
+title: Events
+---
+
+<header class="page-head wrap">
+    <span class="burst burst--m" style="--s:150px" aria-hidden="true">our first<br>event!</span>
+    <span aria-hidden="true">
+        <i class="deco deco-star" style="--s:52px;--r:-10deg;right:26%;top:2rem"></i>
+        <i class="deco deco-spark deco--twinkle" style="--s:38px;right:9%;bottom:1.4rem"></i>
+        <i class="deco deco-smile deco--lg" style="--s:58px;--r:8deg;right:36%;bottom:1.6rem;--d:-2s"></i>
+        <i class="deco deco-plus deco--lg" style="--s:34px;--r:12deg;right:45%;top:3rem;--d:-4s"></i>
+    </span>
+    <p class="label">Index / Event</p>
+    <h1><span class="squiggle">Events</span></h1>
+    <p>Seminars, talks and meetups hosted by AgIL. Everyone is welcome.</p>
+</header>
+
+<div class="wrap" style="padding-top:2.5rem">
+    {% assign events = site.events | sort: "date" | reverse %}
+    {% assign today = site.time | date: "%Y-%m-%d" %}
+    <div class="event-grid">
+        {% for e in events %}
+        {% assign ed = e.date | date: "%Y-%m-%d" %}
+        <a href="{{ e.url | relative_url }}" class="event-card">
+            <figure class="cut cut--tape" style="margin:0">
+                <div class="cut__paper"><img src="{{ e.poster | relative_url }}" alt="Poster: {{ e.title }}" loading="lazy"></div>
+            </figure>
+            <div class="event-card-meta">
+                <span class="label">Event {{ e.number | prepend: "0" }} · {{ e.date | date: "%b %-d, %Y" }}</span>
+                <h2>{{ e.title }}</h2>
+                <span class="sticker {% if ed >= today %}sticker--mint{% endif %}">{% if ed >= today %}Upcoming{% else %}Past event{% endif %}</span>
+            </div>
+        </a>
+        {% endfor %}
+        <div class="event-card event-card--soon" aria-hidden="true">
+            <i class="deco deco-spark deco--twinkle deco--static" style="--s:44px"></i>
+            <span class="hand">next coffee talk<br>coming soon…</span>
+            <i class="deco deco-flower deco--static" style="--s:60px;--r:10deg"></i>
+        </div>
+    </div>
+</div>

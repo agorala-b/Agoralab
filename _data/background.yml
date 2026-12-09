@@ -1,0 +1,16 @@
+- name: Computing, AI & Engineering
+  percent: 40
+  count: 8
+  color: --agil-sky
+- name: Business & Management
+  percent: 30
+  count: 6
+  color: --agil-primary
+- name: FinTech & Digital Business
+  percent: 25
+  count: 5
+  color: --agil-mint
+- name: Language & Education
+  percent: 5
+  count: 1
+  color: --agil-secondary

@@ -2,189 +2,413 @@
 layout: default
 ---
 
-<!-- Part 1: Hero -->
-<section class="agil-hero">
-    <div class="agil-hero-inner">
-        <div class="agil-hero-text">
-            <h1>Welcome to <span>AgIL</span></h1>
-            <p>We concentrate on machine-learning models and algorithms to understand natural language. Here are our
-                major research topics that we are currently interested in.</p>
-            <a href="{{ '/people.html' | relative_url }}" class="agil-btn-primary">Meet Our People →</a>
-        </div>
-        <div class="agil-hero-visual">
-            <img src="{{ '/assets/images/home.jpg' | relative_url }}" alt="AgIL Lab Research">
-        </div>
+<!-- 00 HERO -->
+<section class="hero">
+    <div class="hero-deco" aria-hidden="true">
+        <i class="deco deco-spark deco--twinkle" style="--s:46px;--r:10deg;left:47%;top:9%"></i>
+        <i class="deco deco-star" style="--s:60px;--r:-12deg;left:3%;top:50%;--d:-2s"></i>
+        <i class="deco deco-flower deco--lg" style="--s:84px;--r:8deg;left:33%;bottom:5%;--d:-4s"></i>
+        <i class="deco deco-sparks deco--twinkle" style="--s:34px;left:52%;top:46%;--d:-1s"></i>
+        <i class="deco deco-heart" style="--s:40px;--r:-14deg;left:1.5%;top:12%;--d:-3s"></i>
+        <i class="deco deco-plus deco--lg" style="--s:38px;--r:15deg;right:2%;bottom:7%;--d:-5s"></i>
+        <i class="deco deco-dots deco--lg" style="--s:70px;left:41%;top:2%"></i>
+        <i class="deco deco-arrow deco--lg" style="--s:120px;--r:6deg;left:24%;bottom:6%"></i>
+        <span class="note-hand" style="left:26%;bottom:21%">hi there!</span>
     </div>
-</section>
-
-<!-- Part 2: About Us (Content preserved from original) -->
-<section class="agil-section" id="about">
-    <h2 class="agil-section-title">About Us</h2>
-    <div class="agil-about-content" style="line-height: 1.8; color: var(--agil-text); font-size: 1.05rem;">
-        <p><b style="color: var(--agil-primary);">Agora Intelligence Lab (AgIL)</b> is an independent, open research lab currently
-            not affiliated with any institution or organization yet. AgIL is founded on the principle of academic
-            freedom,
-            fostering a collaborative environment where researchers, students, and practitioners can explore and develop
-            innovative ideas without structural constraints. AgIL adopts a multi-disciplinary and multi problem
-            oriented approach to AI research. Rather than focusing solely on technical dimensions, the lab embraces a
-            broad spectrum of domains surrounding AI, including computer science, social sciences, linguistics,
-            cognitive science, ethics, and human-centered studies. We view AI not only as a computational tool but as a
-            transformative paradigm that intersects with society, language, culture, and human behavior. Our research
-            spans core AI methodologies such as machine learning, deep learning, computer vision, natural language
-            processing, and intelligent systems while also addressing social impact, language technologies, AI ethics,
-            human AI interaction, and interdisciplinary applications. By integrating technical rigor with social and
-            linguistic perspectives, AgIL aims to advance AI systems that are not only intelligent, but also
-            responsible, interpretable, and societally aligned. AgIL aspires to become a dynamic and open intellectual
-            hub where diverse disciplines converge, bold ideas are cultivated, and impactful research is created at the
-            intersection of AI and the broader human context.</p>
-    </div>
-</section>
-
-
-<!-- Part 3: Slide (Simple JS Carousel client-side only) -->
-
-<section class="agil-section" style="background-color: var(--agil-muted); max-width: 100%; padding: 3rem 1.5rem;"
-    id="gallery">
-    <div style="max-width: 900px; margin: 0 auto;">
-        <div class="agil-carousel-container"
-            style="position: relative; border-radius: var(--agil-radius); overflow: hidden; box-shadow: var(--agil-shadow-lg); aspect-ratio: 21/9; background: #000;">
-            <div class="agil-carousel-track" id="home-carousel" style="width: 100%; height: 100%;">
-                <img src="{{ '/assets/images/carousel/574932800_122265602408072138_4278156746198278996_n.jpg' | relative_url }}"
-                    style="width: 100%; height: 100%; object-fit: cover; display: block;" class="carousel-img active">
-                <img src="{{ '/assets/images/carousel/slide_5.jpg' | relative_url }}"
-                    style="width: 100%; height: 100%; object-fit: cover; display: none;" class="carousel-img">
-                <img src="{{ '/assets/images/carousel/slide_4.jpg' | relative_url }}"
-                    style="width: 100%; height: 100%; object-fit: cover; display: none;" class="carousel-img">
+    <div class="wrap grid-12">
+        <div class="hero-text">
+            <div class="hero-kicker">
+                <span class="label">Agora Intelligence Lab</span>
+                <span class="sticker sticker--mint">where AI meets people</span>
             </div>
-            <button id="carousel-prev"
-                style="position: absolute; top: 50%; left: 1rem; transform: translateY(-50%); background: rgba(255,255,255,0.85); color: #1f2937; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; font-size: 1.5rem; z-index: 10; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">&#10094;</button>
-            <button id="carousel-next"
-                style="position: absolute; top: 50%; right: 1rem; transform: translateY(-50%); background: rgba(255,255,255,0.85); color: #1f2937; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; font-size: 1.5rem; z-index: 10; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">&#10095;</button>
+            <h1>Ag<span>IL</span></h1>
+            <p class="hero-sub">We concentrate on machine-learning models and algorithms to understand natural
+                language. Here are our major research topics that we are currently interested in.</p>
+            <a href="{{ '/people.html' | relative_url }}" class="btn">Meet our people <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-visual">
+            <div class="blob" aria-hidden="true"></div>
+            <figure class="cut cut--tape" style="margin:0">
+                <div class="cut__paper"><img src="{{ '/assets/images/home.jpg' | relative_url }}" alt="AgIL lab members outside the lab"></div>
+            </figure>
+            <figure class="cut cut--b cut--small" style="margin:0">
+                <div class="cut__paper"><img src="{{ '/assets/images/carousel/slide_5.jpg' | relative_url }}" alt="AgIL at a conference" loading="lazy"></div>
+            </figure>
+            <span class="sticker s1 sticker--coral">hello, we are AgIL!</span>
+            <span class="sticker s2 sticker--sky">AI research</span>
+            <span class="sticker s3 sticker--mint">open lab</span>
+            <svg class="doodle-star" viewBox="0 0 100 100" aria-hidden="true">
+                <path d="M50 4 L61 36 L95 38 L68 58 L78 92 L50 72 L22 92 L32 58 L5 38 L39 36 Z" fill="#FAD06C" stroke="#121212" stroke-width="4" stroke-linejoin="round" />
+            </svg>
         </div>
     </div>
 </section>
 
-<!-- Part 4: Recent News (Combined News & Activities, Client-side pagination) -->
-<section class="agil-section" id="news" style="padding-top: 1rem; padding-bottom: 1.5rem;">
-    <h2 class="agil-section-title">Recent News</h2>
-    <div class="agil-news-container" id="news-container">
-        {% for news in site.data.news %}
-        <div class="agil-news-card" data-page="1"
-            style="display: none; background: var(--agil-bg); border-radius: var(--agil-radius); padding: 1.25rem; margin-bottom: 0.75rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border-left: 4px solid var(--agil-primary); font-size: 0.95rem;">
-            <span style="font-size: 0.8rem; color: var(--agil-primary); font-weight: 600;">{{ news.date }}</span>
-            <h3 style="margin: 0.4rem 0; color: var(--agil-text); font-size: 1.1rem;">{{ news.title }}</h3>
-            <p style="color: var(--agil-text-light); margin: 0; line-height: 1.5;">{{ news.content }}</p>
-        </div>
+<div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+        {% for i in (1..2) %}
+        <span>Machine learning</span><i>✱</i><span>Natural language</span><i>✱</i><span>Computer vision</span><i>✱</i><span>Deep learning</span><i>✱</i><span>Intelligent systems</span><i>✱</i><span>AI ethics</span><i>✱</i><span>Human–AI interaction</span><i>✱</i>
         {% endfor %}
     </div>
+</div>
 
-    <div class="agil-pagination" id="news-pagination"
-        style="display: flex; justify-content: center; gap: 0.5rem; margin-top: 2rem;">
-        <!-- Rendered by JS -->
+<div class="ticker ticker--coral" aria-hidden="true">
+    <div class="ticker-track">
+        {% for i in (1..2) %}
+        <span>Open research</span><i>✱</i><span>Academic freedom</span><i>✱</i><span>Interdisciplinary</span><i>✱</i><span>Responsible AI</span><i>✱</i><span>Human-centered</span><i>✱</i><span>Language &amp; society</span><i>✱</i>
+        {% endfor %}
+    </div>
+</div>
+
+<!-- 01 SCOPE -->
+<section class="section scope" id="scope">
+    <div class="wrap">
+        <div class="sec-head">
+            <div class="sec-num"><b>01</b> / Scope</div>
+            <h2 class="sec-title"><span class="squiggle">What we care about</span></h2>
+        </div>
+        <div class="scope-grid">
+            <div class="scope-text">
+                <p class="scope-kicker">Our scope</p>
+                <p class="scope-lead">AI that works <mark>with people</mark> and <mark class="mk-sky">for society.</mark></p>
+                <p class="scope-sub">AgIL is <b>multidisciplinary</b> by design. We bring machine learning, language, vision, cognition and ethics together to tackle problems that no single field can solve alone, always aiming at <b>human flourishing</b> and the <b>greater good</b>.</p>
+                <ul class="scope-pills">
+                    <li style="--c:var(--agil-mint)">Open</li>
+                    <li style="--c:var(--agil-primary)">Human Computer Interaction</li>
+                    <li style="--c:var(--agil-lav)">Interpretable</li>
+                    <li style="--c:var(--agil-peach)">Interdisciplinary</li>
+                    <li style="--c:var(--agil-sky)">Trustworthy</li>
+                </ul>
+            </div>
+            <div class="venn" role="img" aria-label="AI, People and Society overlap at human flourishing and the greater good">
+                <span class="venn-blob" aria-hidden="true"></span>
+                <div class="venn-c venn-c1"><svg class="vd vd1" viewBox="0 0 60 60" aria-hidden="true"><rect x="14" y="14" width="32" height="32" rx="6" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="23" y="23" width="14" height="14" rx="3" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 14V6M30 14V6M38 14V6M22 46v8M30 46v8M38 46v8M14 22H6M14 30H6M14 38H6M46 22h8M46 30h8M46 38h8" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><b>AI</b></div>
+                <div class="venn-c venn-c2"><svg class="vd vd2" viewBox="0 0 70 60" aria-hidden="true"><circle cx="20" cy="22" r="12" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="22" r="12" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="20" r="1.8" fill="#121212"/><circle cx="24" cy="20" r="1.8" fill="#121212"/><circle cx="46" cy="20" r="1.8" fill="#121212"/><circle cx="54" cy="20" r="1.8" fill="#121212"/><path d="M15 27Q20 32 25 27M45 27Q50 32 55 27" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/><path d="M35 56 C20 46 20 38 28 38 C32 38 35 41 35 43 C35 41 38 38 42 38 C50 38 50 46 35 56Z" fill="#F8B4CB" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><b>People</b></div>
+                <div class="venn-c venn-c3"><svg class="vd vd3" viewBox="0 0 70 60" aria-hidden="true"><path d="M6 54 H64" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 54V32L22 22L34 32V54" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="18" y="40" width="8" height="14" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/><path d="M40 54V38H58V54" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="52" cy="14" r="7" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/><path d="M40 38L49 30L58 38" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><b>Society</b></div>
+                <ul class="venn-chips" aria-hidden="true">
+                    <li class="vc c1" style="--c:var(--agil-sky)">Language &amp; Speech</li>
+                    <li class="vc c2" style="--c:var(--agil-sky)">Trust &amp; Security</li>
+                    <li class="vc c3" style="--c:var(--agil-sky)">Robots &amp; Brain-inspired</li>
+                    <li class="vc c4" style="--c:var(--agil-primary)">Health &amp; Clinical</li>
+                    <li class="vc c5" style="--c:var(--agil-primary)">Human sensing</li>
+                    <li class="vc c6" style="--c:var(--agil-mint)">Environment</li>
+                    <li class="vc c7" style="--c:var(--agil-mint)">Agriculture</li>
+                    <li class="vc c8" style="--c:var(--agil-mint)">Finance</li>
+                </ul>
+                <span class="venn-core">human<br>flourishing<br>&amp; greater good</span>
+                <i class="deco deco-star" style="--s:46px;--r:12deg;right:2%;top:2%" aria-hidden="true"></i>
+                <i class="deco deco-heart deco--lg" style="--s:38px;--r:-10deg;left:0;bottom:12%;--d:-2s" aria-hidden="true"></i>
+                <i class="deco deco-spark deco--twinkle" style="--s:32px;left:10%;top:6%" aria-hidden="true"></i>
+            </div>
+        </div>
+
+        <div class="scope-head-row"><h3 class="scope-sub-head"><span class="hand">where it shows up</span></h3></div>
+        <div class="themes">
+            <a class="theme" href="{{ '/publications.html' | relative_url }}" style="--c:var(--agil-primary);--r:-1deg">
+                <span class="theme-tape" aria-hidden="true"></span><div class="theme-art"><svg viewBox="0 0 200 130" aria-hidden="true"><path d="M14 66 C4 30 52 6 100 12 C150 6 196 30 188 70 C184 108 142 126 100 122 C52 126 20 104 14 66Z" fill="#fff" opacity=".65"/><circle cx="14" cy="14" r="1.6" fill="#121212" opacity=".5"/><circle cx="14" cy="23" r="1.6" fill="#121212" opacity=".5"/><circle cx="23" cy="14" r="1.6" fill="#121212" opacity=".5"/><circle cx="23" cy="23" r="1.6" fill="#121212" opacity=".5"/><circle cx="32" cy="14" r="1.6" fill="#121212" opacity=".5"/><circle cx="32" cy="23" r="1.6" fill="#121212" opacity=".5"/><path d="M171 22H181M176 17V27" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/><path d="M24 96 Q24.8 103.2 32 104 Q24.8 104.8 24 112 Q23.2 104.8 16 104 Q23.2 103.2 24 96Z" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/>
+<path d="M30 112 C30 82 94 82 94 112Z" fill="#121212" transform="translate(3 3)"/><path d="M30 112 C30 82 94 82 94 112Z" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="65" cy="59" r="20" fill="#121212"/><circle cx="62" cy="56" r="20" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="54" cy="52" r="2.6" fill="#121212"/><circle cx="70" cy="52" r="2.6" fill="#121212"/><circle cx="48" cy="61" r="4" fill="#F58FAF" opacity=".7"/><circle cx="76" cy="61" r="4" fill="#F58FAF" opacity=".7"/><path d="M53 63 Q62 75 71 63Z" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+<path d="M106 112 C106 82 170 82 170 112Z" fill="#B5D6F4" opacity=".55" stroke="#121212" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+<circle cx="138" cy="56" r="20" fill="#B5D6F4" opacity=".55" stroke="#121212" stroke-width="3" stroke-dasharray="6 6"/><circle cx="130" cy="52" r="2.6" fill="#121212"/><circle cx="146" cy="52" r="2.6" fill="#121212"/><path d="M130 64 Q138 70 146 64" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/>
+<path d="M86 84 H114 M92 78 l-7 6 7 6 M108 78 l7 6 -7 6" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/>
+<path transform="translate(100 26) scale(0.62)" d="M0 22 C-26 4 -24 -14 -10 -14 C-4 -14 0 -9 0 -5 C0 -9 4 -14 10 -14 C24 -14 26 4 0 22Z" fill="#F8B4CB" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.84"/>
+<path d="M62 124 H88 L94 114 L102 130 L110 118 L116 124 H138" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" opacity="0"/>
+</svg></div>
+                <span class="theme-count">9 papers</span>
+                <h4>Health &amp; Clinical AI</h4>
+                <p>Digital twins for stroke care, early autism screening, rehabilitation, surgical imaging and drug discovery.</p>
+                <div class="theme-tags"><span>digital twin</span><span>clinical AI</span><span>biomedical</span></div>
+            </a>
+            <a class="theme" href="{{ '/publications.html' | relative_url }}" style="--c:var(--agil-sky);--r:.8deg">
+                <span class="theme-tape" aria-hidden="true"></span><div class="theme-art"><svg viewBox="0 0 200 130" aria-hidden="true"><rect x="0" y="0" width="200" height="130" fill="#E4F1FC" opacity=".0"/>
+<circle cx="156" cy="32" r="15" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M156 8V2M156 62V56M132 32H126M186 32h-6M139 15l-4 -4M173 49l4 4M173 15l4 -4M139 49l-4 4" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/>
+<path d="M30 40 C14 40 14 22 32 22 C36 8 60 8 66 22 C84 20 88 40 70 40Z" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 98 C30 66 76 64 104 92 C132 66 172 70 200 96 V130 H0Z" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 110 C40 90 80 96 120 110 C150 100 176 100 200 108 V130 H0Z" fill="#9FD8B8" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 118 Q25 108 50 118 T100 118 T150 118 T200 118 V130 H0Z" fill="#B5D6F4" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 124 Q22 120 30 124 M120 125 Q128 121 136 125" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<rect x="30" y="78" width="7" height="22" rx="2" fill="#FFCDB0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="68" r="15" fill="#8FD1A8" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="28" cy="64" r="2.2" fill="#121212" opacity=".35"/>
+<g transform="translate(118 50)"><path d="M-22 -6 H22" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><ellipse cx="-22" cy="-9" rx="10" ry="3" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><ellipse cx="22" cy="-9" rx="10" ry="3" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><path d="M-22 -6V-2M22 -6V-2" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><rect x="-14" y="-4" width="28" height="14" rx="6" fill="#121212" transform="translate(2 2)"/><rect x="-14" y="-4" width="28" height="14" rx="6" fill="#D3C7F3" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="3" r="4" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/><circle cx="0" cy="3" r="1.3" fill="#121212"/><path d="M-10 10 L-14 16 M10 10 L14 16" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><path d="M0 16 V36" fill="none" stroke="#121212" stroke-width="2.4" stroke-dasharray="3 5" stroke-linecap="round"/><path d="M-9 44 L0 36 L9 44" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/></g>
+<path d="M86 11 Q86.7 17.3 93 18 Q86.7 18.7 86 25 Q85.3 18.7 79 18 Q85.3 17.3 86 11Z" fill="#F8B4CB" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/></svg></div>
+                <span class="theme-count">6 papers</span>
+                <h4>Environment &amp; Disaster</h4>
+                <p>Water-level forecasting for reservoirs, explainable landslide risk and UAV wildlife monitoring.</p>
+                <div class="theme-tags"><span>hydrology</span><span>forecasting</span><span>explainable</span></div>
+            </a>
+            <a class="theme" href="{{ '/publications.html' | relative_url }}" style="--c:var(--agil-mint);--r:-.6deg">
+                <span class="theme-tape" aria-hidden="true"></span><div class="theme-art"><svg viewBox="0 0 200 130" aria-hidden="true"><path d="M14 66 C4 30 52 6 100 12 C150 6 196 30 188 70 C184 108 142 126 100 122 C52 126 20 104 14 66Z" fill="#fff" opacity=".65"/>
+<path d="M10 112 H190" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="76" r="27" fill="#121212" transform="translate(3 3)"/><circle cx="64" cy="76" r="27" fill="#FF9FA8" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 50 l-8 8 l8 -2 l8 2z" fill="#8FD1A8" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><path d="M52 70 q4 -6 10 -6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<path d="M118 62 C98 62 100 98 122 108 C144 98 146 62 126 62 C122 66 122 66 118 62Z" fill="#121212" transform="translate(3 3)"/><path d="M118 62 C98 62 100 98 122 108 C144 98 146 62 126 62 C122 66 122 66 118 62Z" fill="#F58FAF" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M112 58 l10 6 l10 -6 l-4 -6 h-12z" fill="#8FD1A8" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><circle cx="114" cy="80" r="1.5" fill="#fff"/><circle cx="124" cy="90" r="1.5" fill="#fff"/><circle cx="130" cy="76" r="1.5" fill="#fff"/>
+<ellipse cx="168" cy="96" rx="14" ry="17" fill="#121212" transform="translate(3 3)"/><ellipse cx="168" cy="96" rx="14" ry="17" fill="#FFF3C4" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 40 H42 M30 40 V52 M98 40 H86 M98 40 V52 M30 112 H42 M30 112 V100 M98 112 H86 M98 112 V100" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2" stroke-dasharray="0"/>
+<rect x="34" y="14" width="62" height="18" rx="9" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><text x="65" y="27" text-anchor="middle" font-family="Patrick Hand,cursive" font-size="15" fill="#121212">ripe 98%</text>
+<path d="M176 23 Q176.7 29.3 183 30 Q176.7 30.7 176 37 Q175.3 30.7 169 30 Q175.3 29.3 176 23Z" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/><path d="M145 28H155M150 23V33" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg></div>
+                <span class="theme-count">7 papers</span>
+                <h4>Agriculture &amp; Food</h4>
+                <p>Lightweight detectors that grade fruit, eggs and cashew nuts in real time, even on mobile.</p>
+                <div class="theme-tags"><span>YOLO</span><span>segmentation</span><span>edge AI</span></div>
+            </a>
+            <a class="theme" href="{{ '/publications.html' | relative_url }}" style="--c:var(--agil-lav);--r:1deg">
+                <span class="theme-tape" aria-hidden="true"></span><div class="theme-art"><svg viewBox="0 0 200 130" aria-hidden="true"><path d="M14 66 C4 30 52 6 100 12 C150 6 196 30 188 70 C184 108 142 126 100 122 C52 126 20 104 14 66Z" fill="#fff" opacity=".65"/>
+<rect x="30" y="20" width="124" height="86" rx="9" fill="#121212" transform="translate(4 4)"/><rect x="30" y="20" width="124" height="86" rx="9" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 29 a9 9 0 0 1 9 -9 H145 a9 9 0 0 1 9 9 V38 H30Z" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="42" cy="29" r="2.6" fill="#121212"/><circle cx="52" cy="29" r="2.6" fill="#121212"/><circle cx="62" cy="29" r="2.6" fill="#121212"/>
+<rect x="44" y="72" width="14" height="24" rx="2" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><rect x="64" y="60" width="14" height="36" rx="2" fill="#B5D6F4" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><rect x="84" y="66" width="14" height="30" rx="2" fill="#D3C7F3" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><rect x="104" y="48" width="14" height="48" rx="2" fill="#F8B4CB" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><path d="M38 96 H146" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+<path d="M44 62 L68 50 L90 56 L124 40" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M114 38 L125 39 L121 49" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+<circle cx="142" cy="86" r="17" fill="#fff" opacity=".7" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M154 99 L170 116" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/><circle cx="142" cy="86" r="17" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M134 86 L140 92 L151 79" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6"/>
+<path d="M170 14 l22 8 v18 c0 16 -11 25 -22 30 c-11 -5 -22 -14 -22 -30 v-18z" fill="#121212" transform="translate(3 3) scale(.8) translate(30 8)"/><path d="M170 14 l22 8 v18 c0 16 -11 25 -22 30 c-11 -5 -22 -14 -22 -30 v-18z" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="scale(.8) translate(30 8)" stroke-width="3.6"/><path d="M161 38 l7 7 l13 -14" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<path d="M18 32 Q18.8 39.2 26 40 Q18.8 40.8 18 48 Q17.2 40.8 10 40 Q17.2 39.2 18 32Z" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/><path d="M179 100H189M184 95V105" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg></div>
+                <span class="theme-count">4 papers</span>
+                <h4>Finance &amp; Economy</h4>
+                <p>Fraud surveillance, credit-risk digital twins, knowledge graphs and demand forecasting.</p>
+                <div class="theme-tags"><span>neurosymbolic</span><span>risk</span><span>supply chain</span></div>
+            </a>
+            <a class="theme" href="{{ '/publications.html' | relative_url }}" style="--c:var(--agil-secondary);--r:.6deg">
+                <span class="theme-tape" aria-hidden="true"></span><div class="theme-art"><svg viewBox="0 0 200 130" aria-hidden="true"><path d="M14 66 C4 30 52 6 100 12 C150 6 196 30 188 70 C184 108 142 126 100 122 C52 126 20 104 14 66Z" fill="#fff" opacity=".65"/>
+<path d="M100 12 l44 16 v34 c0 30 -22 48 -44 58 c-22 -10 -44 -28 -44 -58 v-34z" fill="#121212" transform="translate(4 4)"/><path d="M100 12 l44 16 v34 c0 30 -22 48 -44 58 c-22 -10 -44 -28 -44 -58 v-34z" fill="#D3C7F3" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 24 l32 12 v26 c0 22 -16 36 -32 44 c-16 -8 -32 -22 -32 -44 v-26z" fill="#fff" opacity=".6"/>
+<path d="M86 62 v-8 a14 14 0 0 1 28 0 v8" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/><rect x="80" y="62" width="40" height="30" rx="7" fill="#121212" transform="translate(3 3)"/><rect x="80" y="62" width="40" height="30" rx="7" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="100" cy="74" r="4.5" fill="#121212"/><path d="M100 78 V85" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"/>
+<rect x="8" y="30" width="46" height="34" rx="7" fill="#121212" transform="translate(3 3)"/><rect x="8" y="30" width="46" height="34" rx="7" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 41 l-7 6 7 6 M40 41 l7 6 -7 6 M33 38 l-5 18" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/>
+<circle cx="168" cy="82" r="14" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="168" cy="82" r="5" fill="#B5D6F4" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><path d="M152 82 C158 68 178 68 184 82 C178 96 158 96 152 82Z" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" opacity="0"/>
+<rect x="150" y="12" width="44" height="24" rx="12" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><text x="172" y="29" text-anchor="middle" font-family="Patrick Hand,cursive" font-size="14" fill="#121212">safe</text>
+<path d="M18 92 Q18.8 99.2 26 100 Q18.8 100.8 18 108 Q17.2 100.8 10 100 Q17.2 99.2 18 92Z" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/><path d="M171 116H181M176 111V121" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg></div>
+                <span class="theme-count">cross-cutting</span>
+                <h4>Trust &amp; Security</h4>
+                <p>Explainable, privacy-preserving and secure AI, from federated learning to attack detection and transparent decisions.</p>
+                <div class="theme-tags"><span>explainable AI</span><span>privacy</span><span>cybersecurity</span></div>
+            </a>
+            <a class="theme" href="{{ '/publications.html' | relative_url }}" style="--c:var(--agil-peach);--r:-.8deg">
+                <span class="theme-tape" aria-hidden="true"></span><div class="theme-art"><svg viewBox="0 0 200 130" aria-hidden="true"><path d="M14 66 C4 30 52 6 100 12 C150 6 196 30 188 70 C184 108 142 126 100 122 C52 126 20 104 14 66Z" fill="#fff" opacity=".65"/>
+<rect x="14" y="78" width="30" height="16" rx="4" fill="#121212" transform="translate(3 3)"/><rect x="14" y="78" width="30" height="16" rx="4" fill="#D3C7F3" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 78 V62 M36 78 V62" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><circle cx="22" cy="60" r="2.5" fill="#121212"/><circle cx="36" cy="60" r="2.5" fill="#121212"/><circle cx="22" cy="87" r="1.8" fill="#121212"/><circle cx="29" cy="87" r="1.8" fill="#121212"/>
+<path d="M52 74 Q60 86 52 98 M60 68 Q73 86 60 104 M68 62 Q86 86 68 110" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" opacity=".85"/>
+<circle cx="102" cy="40" r="12" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M102 52 V84 M102 62 L84 76 M102 62 L120 54 M102 84 L90 110 M102 84 L116 110" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<circle cx="102" cy="62" r="4" fill="#F58FAF" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><circle cx="84" cy="76" r="4" fill="#B5D6F4" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><circle cx="120" cy="54" r="4" fill="#B5D6F4" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><circle cx="102" cy="84" r="4" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><circle cx="90" cy="110" r="4" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><circle cx="116" cy="110" r="4" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<circle cx="164" cy="42" r="12" fill="none" stroke="#121212" stroke-width="3" stroke-dasharray="5 5" opacity=".7"/><path d="M164 54 V84 M164 62 L150 52 M164 62 L180 76 M164 84 L152 110 M164 84 L178 98" fill="none" stroke="#121212" stroke-width="3.4" stroke-dasharray="5 5" stroke-linecap="round" opacity=".7"/>
+<path d="M130 30 H146" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><path d="M142 25 l6 5 -6 5" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><path d="M182 10 Q182.6 15.4 188 16 Q182.6 16.6 182 22 Q181.4 16.6 176 16 Q181.4 15.4 182 10Z" fill="#F8B4CB" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/></svg></div>
+                <span class="theme-count">6 papers</span>
+                <h4>Human Sensing &amp; Motion</h4>
+                <p>Pose and action understanding from WiFi, skeletons and video, for rehab, traffic gestures and anticipation.</p>
+                <div class="theme-tags"><span>WiFi sensing</span><span>pose</span><span>graph</span></div>
+            </a>
+            <a class="theme" href="{{ '/publications.html' | relative_url }}" style="--c:var(--agil-sky);--r:.7deg">
+                <span class="theme-tape" aria-hidden="true"></span><div class="theme-art"><svg viewBox="0 0 200 130" aria-hidden="true"><path d="M14 66 C4 30 52 6 100 12 C150 6 196 30 188 70 C184 108 142 126 100 122 C52 126 20 104 14 66Z" fill="#fff" opacity=".65"/>
+<path d="M100 22 C82 14 62 24 64 40 C48 42 44 62 58 70 C50 84 64 100 82 96 C88 108 112 108 118 96 C136 100 150 84 142 70 C156 62 152 42 136 40 C138 24 118 14 100 22Z" fill="#121212" transform="translate(4 4)"/>
+<path d="M100 22 C82 14 62 24 64 40 C48 42 44 62 58 70 C50 84 64 100 82 96 C88 108 112 108 118 96 C136 100 150 84 142 70 C156 62 152 42 136 40 C138 24 118 14 100 22Z" fill="#F8B4CB" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 24 V98 M100 46 C88 46 82 54 86 62 M100 70 C112 70 118 78 112 86 M100 34 C110 34 116 40 112 48 M78 50 C72 54 72 62 78 64 M122 56 C130 56 134 62 130 68" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+<circle cx="64" cy="40" r="4" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/><circle cx="142" cy="70" r="4" fill="#B5D6F4" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/><circle cx="82" cy="96" r="4" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/>
+<path d="M142 70 H170 L178 62 M64 40 H40 L32 48" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><circle cx="178" cy="60" r="4" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/><circle cx="30" cy="50" r="4" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/>
+<rect x="150" y="96" width="40" height="16" rx="5" fill="#121212" transform="translate(3 3)"/><rect x="150" y="96" width="40" height="16" rx="5" fill="#D3C7F3" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M164 96 L150 70 L170 54" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/><circle cx="150" cy="70" r="5" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><path d="M170 54 l8 -4 M170 54 l7 7" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+<rect x="10" y="98" width="38" height="14" rx="6" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="94" r="0" fill="none"/>
+<path d="M120 8 Q120.6 13.4 126 14 Q120.6 14.6 120 20 Q119.4 14.6 114 14 Q119.4 13.4 120 8Z" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/><path d="M19 22H29M24 17V27" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg></div>
+                <span class="theme-count">5 papers</span>
+                <h4>Robots &amp; Brain-Inspired AI</h4>
+                <p>Neuromorphic, bio-inspired and brain-inspired models for robots, from zero-shot navigation to 4D scenes and UAV positioning.</p>
+                <div class="theme-tags"><span>neuromorphic</span><span>bio-inspired</span><span>navigation</span></div>
+            </a>
+            <a class="theme" href="{{ '/publications.html' | relative_url }}" style="--c:var(--agil-primary);--r:-1deg">
+                <span class="theme-tape" aria-hidden="true"></span><div class="theme-art"><svg viewBox="0 0 200 130" aria-hidden="true"><path d="M14 66 C4 30 52 6 100 12 C150 6 196 30 188 70 C184 108 142 126 100 122 C52 126 20 104 14 66Z" fill="#fff" opacity=".65"/>
+<circle cx="55" cy="85" r="24" fill="#121212"/><circle cx="52" cy="82" r="24" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="78" r="2.6" fill="#121212"/><circle cx="60" cy="78" r="2.6" fill="#121212"/><circle cx="38" cy="87" r="4" fill="#F58FAF" opacity=".7"/><circle cx="66" cy="87" r="4" fill="#F58FAF" opacity=".7"/><path d="M43 89 Q52 101 61 89Z" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><circle cx="151" cy="85" r="24" fill="#121212"/><circle cx="148" cy="82" r="24" fill="#F8B4CB" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="140" cy="78" r="2.6" fill="#121212"/><circle cx="156" cy="78" r="2.6" fill="#121212"/><circle cx="134" cy="87" r="4" fill="#F58FAF" opacity=".7"/><circle cx="162" cy="87" r="4" fill="#F58FAF" opacity=".7"/><path d="M139 89 Q148 101 157 89Z" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+<g transform="translate(-8 0)"><path d="M18 8 H92 a12 12 0 0 1 12 12 V34 a12 12 0 0 1 -12 12 H56 L44 58 V46 H30 a12 12 0 0 1 -12 -12 V20 a12 12 0 0 1 0 -12Z" fill="#121212" transform="translate(3 3)"/>
+<path d="M30 8 H92 a12 12 0 0 1 12 12 V34 a12 12 0 0 1 -12 12 H64 L50 58 V46 H30 a12 12 0 0 1 -12 -12 V20 a12 12 0 0 1 12 -12Z" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="53" y="35" text-anchor="middle" font-family="Patrick Hand,cursive" font-size="21" fill="#121212">Hello!</text>
+<g transform="translate(8 0)"><path d="M108 20 H170 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H152 V46 L142 58 V46 H108 a12 12 0 0 1 -12 -12 V32 a12 12 0 0 1 12 -12Z" fill="#121212" transform="translate(3 3)"/>
+<path d="M108 14 H170 a12 12 0 0 1 12 12 V40 a12 12 0 0 1 -12 12 H152 L146 56 V52 H108 a12 12 0 0 1 -12 -12 V26 a12 12 0 0 1 12 -12Z" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="147" y="40" text-anchor="middle" font-family="Patrick Hand,cursive" font-size="20" fill="#121212">Xin chào</text>
+<path d="M88 84 V76 M95 84 V64 M102 84 V72 M109 84 V58 M116 84 V70" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<path transform="translate(100 112) scale(0.5)" d="M0 22 C-26 4 -24 -14 -10 -14 C-4 -14 0 -9 0 -5 C0 -9 4 -14 10 -14 C24 -14 26 4 0 22Z" fill="#F8B4CB" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.00"/><path d="M186 4 Q186.6 9.4 192 10 Q186.6 10.6 186 16 Q185.4 10.6 180 10 Q185.4 9.4 186 4Z" fill="#F8B4CB" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/></svg></div>
+                <span class="theme-count">5 papers</span>
+                <h4>Language, Speech &amp; Multimodal</h4>
+                <p>Vietnamese speech emotion, music for short videos, emoji generation and cross-modal models.</p>
+                <div class="theme-tags"><span>NLP</span><span>speech</span><span>multimodal</span></div>
+            </a>
+        </div>
+        <div class="ribbon" aria-hidden="true"><div class="ribbon-track">{% for i in (1..3) %}<span>for human flourishing</span><i>★</i><span>for the greater good</span><i>♥</i><span>with people</span><i>✦</i><span>for society</span><i>★</i>{% endfor %}</div></div>
+
     </div>
 </section>
 
-<!-- Collaborators Infinite Marquee -->
-<style>
-    .agil-marquee-container {
-        padding: 2rem 1rem 4rem;
-        background: var(--agil-bg);
-        overflow: hidden;
-    }
-
-    .agil-marquee-wrapper {
-        overflow: hidden;
-        position: relative;
-        width: 100%;
-        padding: 1rem 0;
-    }
-
-    .agil-marquee-track {
-        display: flex !important;
-        flex-direction: row !important;
-        flex-wrap: wrap !important;
-        /* Cho phép xuống hàng nếu quá nhiều khi ở trạng thái static */
-        justify-content: center !important;
-        /* Căn giữa khi static */
-        width: 100% !important;
-        /* animation: agil-marquee-scroll 40s linear infinite; */
-        /* Xoá comment dòng này để bật hiệu ứng chạy loop */
-        will-change: transform;
-    }
-
-    .agil-marquee-slide {
-        display: flex !important;
-        align-items: center;
-        justify-content: center;
-        width: 250px;
-        flex-shrink: 0;
-        padding: 5px 10px;
-    }
-
-    .agil-marquee-slide img {
-        height: 100px;
-        width: auto;
-        max-width: 320px;
-        object-fit: contain;
-        transition: 0.3s;
-    }
-
-    .agil-marquee-slide:hover img {
-        transform: scale(1.1);
-    }
-
-    @keyframes agil-marquee-scroll {
-        from {
-            transform: translateX(0);
-        }
-
-        to {
-            transform: translateX(-50%);
-        }
-    }
-</style>
-
-<section class="agil-marquee-container">
-    <h2 class="agil-section-title" style="margin-bottom: 2rem; margin-top: 1rem;">Collaborators</h2>
-    <div class="agil-marquee-wrapper">
-        <div class="agil-marquee-track">
-            {% for i in (1..1) %}
-            <!-- Đổi số 1 thành 8 nếu muốn bật hiệu ứng chạy loop (sau khi đã mở comment phần animation ở trên) -->
-            {% for partner in site.data.partners %}
-            <div class="agil-marquee-slide">
-                <img src="{{ partner.logo | relative_url }}" alt="{{ partner.name }}">
+<!-- 02 ABOUT -->
+<section class="section" id="about">
+    <div class="wrap">
+        <div class="sec-head">
+            <div class="sec-num"><b>02</b> / About</div>
+            <h2 class="sec-title"><span class="squiggle">About us</span></h2>
+        </div>
+        <div class="grid-12">
+            <div class="rail" aria-hidden="true">
+                <span class="burst burst--static" style="--s:132px;--r:-9deg">open &amp;<br>free!</span>
+                <i class="deco deco-star deco--static" style="--s:54px;--r:14deg"></i>
+                <i class="deco deco-squig deco--static" style="--s:120px"></i>
             </div>
-            {% endfor %}
-            {% endfor %}
+            <div class="about-body">
+                <p><b>Agora Intelligence Lab (AgIL)</b> is an independent, open research lab currently
+                    not affiliated with any institution or organization yet. AgIL is founded on the principle of academic
+                    freedom, fostering a collaborative environment where researchers, students, and practitioners can
+                    explore and develop innovative ideas without structural constraints. AgIL adopts a multi-disciplinary
+                    and multi problem oriented approach to AI research. Rather than focusing solely on technical
+                    dimensions, the lab embraces a broad spectrum of domains surrounding AI, including computer science,
+                    social sciences, linguistics, cognitive science, ethics, and human-centered studies. We view AI not
+                    only as a computational tool but as a transformative paradigm that intersects with society, language,
+                    culture, and human behavior. Our research spans core AI methodologies such as machine learning, deep
+                    learning, computer vision, natural language processing, and intelligent systems while also addressing
+                    social impact, language technologies, AI ethics, human AI interaction, and interdisciplinary
+                    applications. By integrating technical rigor with social and linguistic perspectives, AgIL aims to
+                    advance AI systems that are not only intelligent, but also responsible, interpretable, and societally
+                    aligned. AgIL aspires to become a dynamic and open intellectual hub where diverse disciplines converge,
+                    bold ideas are cultivated, and impactful research is created at the intersection of AI and the broader
+                    human context.</p>
+            </div>
         </div>
     </div>
 </section>
 
+<!-- 03 MEMBERS -->
+<section class="section" id="members" style="padding-top:0">
+    <div class="wrap">
+        <div class="sec-head">
+            <div class="sec-num"><b>03</b> / Members</div>
+            <h2 class="sec-title"><span class="squiggle">Who we are</span></h2>
+        </div>
+        {% assign total = 0 %}{% for p in site.people %}{% if p.role_group != 'Alumni' %}{% assign total = total | plus: 1 %}{% endif %}{% endfor %}
+        <div class="bg-wrap">
+            <div class="bg-lead">
+                <p class="bg-big"><b>{{ total }}</b> current members<br>from <b>{{ site.data.background | size }}</b> backgrounds</p>
+                <p class="bg-sub">Computing, business, finance and language, all in one lab. Percent of current members by academic background.</p>
+                <a href="{{ '/people.html' | relative_url }}" class="btn">Meet our people <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <div class="bg-chart">
+                <div class="bg-bar" role="img" aria-label="Members by academic background">
+                    {% for b in site.data.background %}<span style="--w:{{ b.percent }}; --c:var({{ b.color }})" title="{{ b.name }} {{ b.percent }}%"><i>{{ b.percent }}%</i></span>{% endfor %}
+                </div>
+                <ul class="bg-list">
+                    {% for b in site.data.background %}<li style="--c:var({{ b.color }})"><span class="bg-dot"></span><span class="bg-name">{{ b.name }}</span><span class="bg-pct">{{ b.percent }}%</span><span class="bg-ppl">{{ b.count }} {% if b.count == 1 %}person{% else %}people{% endif %}</span></li>{% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
 
-<!-- Inline scripts to handle simple components -->
-<script>
-    // Carousel logic
-    document.addEventListener('DOMContentLoaded', () => {
-        const images = document.querySelectorAll('.carousel-img');
-        if (images.length === 0) return;
-        let currentIdx = 0;
+<!-- 02 MOMENTS -->
+<section class="section" id="gallery" style="padding-top:0">
+    <div class="wrap">
+        <div class="sec-head">
+            <div class="sec-num"><b>04</b> / Moments</div>
+            <h2 class="sec-title"><span class="squiggle">Life in the lab</span></h2>
+        </div>
+        <div class="slider" id="home-slider">
+            <i class="deco deco-flower deco--lg" style="--s:90px;--r:-10deg;left:-110px;top:20%" aria-hidden="true"></i>
+            <i class="deco deco-starc deco--lg" style="--s:64px;--r:16deg;right:-90px;top:8%;--d:-2s" aria-hidden="true"></i>
+            <i class="deco deco-spiral deco--lg" style="--s:80px;right:-100px;bottom:18%;--d:-4s" aria-hidden="true"></i>
+            <i class="deco deco-spark deco--twinkle deco--lg" style="--s:44px;left:-70px;bottom:14%" aria-hidden="true"></i>
+            <figure class="cut cut--tape" style="margin:0">
+                <div class="cut__paper">
+                    <div class="slider-viewport">
+                        <img src="{{ '/assets/images/carousel/574932800_122265602408072138_4278156746198278996_n.jpg' | relative_url }}" alt="AgIL lab activity" class="slide active" loading="lazy">
+                        <img src="{{ '/assets/images/carousel/slide_5.jpg' | relative_url }}" alt="AgIL lab activity" class="slide" loading="lazy">
+                        <img src="{{ '/assets/images/carousel/slide_4.jpg' | relative_url }}" alt="AgIL lab activity" class="slide" loading="lazy">
+                    </div>
+                </div>
+            </figure>
+            <div class="slider-ctrl">
+                <button class="slider-btn" id="carousel-prev" aria-label="Previous photo">←</button>
+                <span class="slider-count" id="slider-count">01 / 03</span>
+                <button class="slider-btn" id="carousel-next" aria-label="Next photo">→</button>
+            </div>
+        </div>
+    </div>
+</section>
 
-        document.getElementById('carousel-next').addEventListener('click', () => {
-            images[currentIdx].style.display = 'none';
-            currentIdx = (currentIdx + 1) % images.length;
-            images[currentIdx].style.display = 'block';
-        });
+<!-- 03 NEWS -->
+<section class="section" id="news" style="padding-top:0">
+    <div class="wrap">
+        <div class="sec-head">
+            <div class="sec-num"><b>05</b> / News</div>
+            <h2 class="sec-title"><span class="squiggle">Recent news</span></h2>
+        </div>
+        <div class="grid-12">
+            <div class="rail rail--sticky" aria-hidden="true">
+                <i class="deco deco-smile deco--static" style="--s:70px;--r:-8deg"></i>
+                <span class="note">what's new in the lab?</span>
+                <i class="deco deco-arrow deco--static" style="--s:96px;--r:70deg"></i>
+                <i class="deco deco-sparky deco--static deco--twinkle" style="--s:38px"></i>
+            </div>
+            <div class="news-list" id="news-container">
+                {% for news in site.data.news %}
+                <article class="news-item" hidden>
+                    <div class="news-date">{{ news.date }}</div>
+                    <div>
+                        <h3>{{ news.title }}</h3>
+                        <p>{{ news.content }}</p>
+                    </div>
+                </article>
+                {% endfor %}
+            </div>
+            <div class="pager" id="news-pagination" aria-label="News pages"></div>
+        </div>
+    </div>
+</section>
 
-        document.getElementById('carousel-prev').addEventListener('click', () => {
-            images[currentIdx].style.display = 'none';
-            currentIdx = (currentIdx - 1 + images.length) % images.length;
-            images[currentIdx].style.display = 'block';
-        });
+<!-- 04 COLLABORATORS -->
+<section class="section" style="padding-top:0">
+    <div class="wrap">
+        <div class="sec-head">
+            <div class="sec-num"><b>06</b> / Partners</div>
+            <h2 class="sec-title"><span class="squiggle">Collaborators</span></h2>
+        </div>
+        <div class="grid-12">
+            <div class="rail" aria-hidden="true">
+                <i class="deco deco-heart deco--static" style="--s:52px;--r:-10deg"></i>
+                <span class="note">good friends!</span>
+                <i class="deco deco-flower deco--static" style="--s:64px;--r:10deg"></i>
+            </div>
+            <div class="partners">
+                {% for partner in site.data.partners %}
+                <figure class="partner">
+                    <div class="partner-logo"><img src="{{ partner.logo | relative_url }}" alt="{{ partner.name }}" loading="lazy"></div>
+                    <figcaption>{{ partner.name }}</figcaption>
+                </figure>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>
 
-        // Auto play
-        setInterval(() => {
-            document.getElementById('carousel-next').click();
-        }, 5000);
-    });
-</script>
+<!-- 07 COLLAB -->
+<section class="section collab-sec" id="collaborate" style="padding-top:0">
+    <div class="wrap">
+        <div class="collab">
+            <i class="deco deco-spark deco--twinkle deco--static c-sp1" style="--s:40px" aria-hidden="true"></i>
+            <i class="deco deco-starm deco--static c-sp2" style="--s:50px;--r:12deg" aria-hidden="true"></i>
+            <div class="collab-text">
+                <span class="sticker sticker--mint">open for collaborations</span>
+                <h2>Let&rsquo;s build <mark>something good</mark> together.</h2>
+                <p>We welcome partners from universities, hospitals, companies and communities, through joint papers, shared datasets, student exchange and applied projects that serve people and society.</p>
+                <ul class="scope-pills">
+                    <li style="--c:var(--agil-primary)">Joint research</li>
+                    <li style="--c:var(--agil-lav)">Industry &amp; clinical projects</li>
+                    <li style="--c:var(--agil-mint)">Workshops &amp; knowledge exchange</li>
+                </ul>
+                <div class="collab-cta">
+                    <a class="mail-card" href="mailto:agoraintellab@gmail.com?subject=AgIL%20collaboration">
+                        <span class="mail-ico" aria-hidden="true"><svg viewBox="0 0 64 48"><rect x="6" y="8" width="52" height="34" rx="6" fill="#fff" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 12 L32 30 L56 12" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 40 L24 26 M56 40 L40 26" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/></svg></span>
+                        <span class="mail-text"><small>write to us</small><b>agoraintellab@gmail.com</b></span>
+                        <span class="mail-go" aria-hidden="true">&rarr;</span>
+                    </a>
+                    <span class="mail-note" aria-hidden="true">say hi!</span>
+                </div>
+            </div>
+            <div class="collab-visual"><svg class="collab-art" viewBox="0 0 200 140" aria-hidden="true">
+<path d="M96 40 H172 V110 H96 V88 a13 13 0 0 0 0 -26 Z" fill="#121212" transform="translate(4 4)"/>
+<path d="M96 40 H172 V110 H96 V88 a13 13 0 0 0 0 -26 Z" fill="#BDE7D0" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 40 H60 a12 12 0 0 1 24 0 H96 V62 a13 13 0 0 1 0 26 V110 H20Z" fill="#121212" transform="translate(4 4)"/>
+<path d="M20 40 H60 a12 12 0 0 1 24 0 H96 V62 a13 13 0 0 1 0 26 V110 H20Z" fill="#F8B4CB" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="78" r="3" fill="#121212"/><circle cx="68" cy="78" r="3" fill="#121212"/><path d="M48 90 Q58 99 68 90" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+<circle cx="134" cy="72" r="3" fill="#121212"/><circle cx="154" cy="72" r="3" fill="#121212"/><path d="M134 84 Q144 93 154 84" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+<path transform="translate(96 22) scale(.55)" d="M0 22 C-26 4 -24 -14 -10 -14 C-4 -14 0 -9 0 -5 C0 -9 4 -14 10 -14 C24 -14 26 4 0 22Z" fill="#FFE08A" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+<path d="M14 24 Q20 14 28 24 M176 26 q8 -10 16 0" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><path d="M180 118 l4 -9 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4z" fill="#D3C7F3" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+</svg></div>
+        </div>
+    </div>
+</section>
+
+<script src="{{ '/assets/js/home.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/pagination.js' | relative_url }}"></script>

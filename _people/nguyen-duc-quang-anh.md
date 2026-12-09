@@ -15,9 +15,10 @@ github: https://github.com/fiyud
 job_title: Chair
 layout: person
 linkedin: https://www.linkedin.com/in/fiyud/
-order: 1
+order: 0
 photo: /assets/images/people/nguyen_duc_quang_anh.jpeg
 role_group: Executive Board
+title: Nguyen Duc Quang Anh
 scholar: https://scholar.google.com/citations?user=mEouKaQAAAAJ&hl=en
 services:
   conferences:

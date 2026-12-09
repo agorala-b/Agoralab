@@ -19,6 +19,8 @@ plugins:
 collections:
   people:
     output: true
+  events:
+    output: true
 
 # Defaults
 defaults:
@@ -34,3 +36,9 @@ defaults:
       type: "people"
     values:
       layout: "person"
+  -
+    scope:
+      path: ""
+      type: "events"
+    values:
+      layout: "event"
