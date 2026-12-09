@@ -60,6 +60,20 @@ def build_site():
                     fm['content_md'] = body
                     people.append(fm)
 
+    # Load events collection (_events/*.md -> /events/<slug>.html)
+    events = []
+    events_dir = os.path.join(BASE_DIR, '_events')
+    if os.path.exists(events_dir):
+        for f in os.listdir(events_dir):
+            if f.endswith('.md'):
+                slug = os.path.splitext(f)[0]
+                with open(os.path.join(events_dir, f), 'r', encoding='utf-8') as fp:
+                    fm, body = parse_frontmatter(fp.read())
+                    fm['slug'] = slug
+                    fm['url'] = f"/events/{slug}.html"
+                    fm['content_md'] = body
+                    events.append(fm)
+
     # Setup Liquid environment
     env = liquid.Environment()
 
@@ -100,6 +114,13 @@ def build_site():
     def filter_markdownify(val):
         return markdown.markdown(str(val or ''))
 
+    def filter_group_by(items, key):
+        groups = {}
+        for it in items or []:
+            groups.setdefault(str(it.get(key, '')), []).append(it)
+        return [{'name': k, 'items': v, 'size': len(v)} for k, v in groups.items()]
+
+    env.filters['group_by'] = filter_group_by
     env.filters['relative_url'] = filter_relative_url
     env.filters['absolute_url'] = filter_absolute_url
     env.filters['where'] = filter_where
@@ -137,11 +158,12 @@ def build_site():
     site_obj = {
         'title': config.get('title', 'AgIL'),
         'description': config.get('description', ''),
+        'time': __import__('datetime').datetime.now(),
         'baseurl': '',
         'url': 'http://localhost:4000',
         'data': site_data,
         'people': people,
-        'time': '2026'
+        'events': events
     }
 
     # Render top-level pages
@@ -177,7 +199,15 @@ def build_site():
         with open(out_file, 'w', encoding='utf-8') as fp:
             fp.write(final_html)
 
-    print(f"  -> Generated {len(people)} people pages")
+    out_events_dir = os.path.join(SITE_DIR, 'events')
+    os.makedirs(out_events_dir, exist_ok=True)
+    for e in events:
+        html_body = markdown.markdown(e.get('content_md', ''))
+        final_html = render_with_layouts(e.get('layout', 'event'), {'site': site_obj, 'page': e}, html_body)
+        with open(os.path.join(out_events_dir, f"{e['slug']}.html"), 'w', encoding='utf-8') as fp:
+            fp.write(final_html)
+
+    print(f"  -> Generated {len(people)} people pages, {len(events)} event pages")
     print("[*] Build completed successfully!")
 
 class AgilRequestHandler(SimpleHTTPRequestHandler):

@@ -1,76 +1,25 @@
-# AgIL Style Guide
+# AgIL Style Guide — Swiss + Photocut + Naive
 
-## Colors
+File: `assets/css/agil-swiss.css` (single stylesheet; legacy `main.css` / `agil-modern.css` removed).
 
-| Token          | Hex       | Usage                                    |
-|----------------|-----------|------------------------------------------|
-| `--primary`    | `#F97350` | Navbar, buttons, headings, accents       |
-| `--primary-light` | `#FA8C6E` | Hover states, lighter accents         |
-| `--primary-dark`  | `#E05A36` | Active states, dark accents           |
-| `--bg`         | `#ffffff` | Page background                          |
-| `--muted`      | `#F7F2E5` | Section backgrounds, cards               |
-| `--text`       | `#1f2937` | Primary text color                       |
-| `--text-light` | `#6b7280` | Secondary text, descriptions             |
-| `--border`     | `#E8E2D5` | Borders, dividers                        |
+## Principles
+- **Swiss**: 12-column grid, flush-left, huge grotesque type (Inter, tight tracking), thick 3px rules, numbered sections (`01 / About`), mono labels (Space Mono).
+- **Photocut**: photos are paper cut-outs — white torn edge, hard offset shadow, slight rotation, tape. Use `.cut > .cut__paper > img` (+ `.cut--tape`, `.cut--b/.cut--c` for other edge shapes).
+- **Naive**: hand-drawn feel — wobbly radius (`--wob`), Patrick Hand stickers (`.sticker`), squiggle underline (`.squiggle`), flat pastel blocks, spinning doodle star.
 
-## Typography
-
-- **Font**: Calibri, Arial, sans-serif, system fallback
-- **Base size**: 16px
-- **Scale**: `sm` 0.875rem, base 1rem, `lg` 1.125rem, `xl` 1.25rem, `2xl` 1.5rem, `3xl` 2rem, `4xl` 2.5rem
-- **Line height**: 1.7 (body), 1.3 (headings)
-
-## Spacing (8px Grid)
-
-| Token       | Value |
-|-------------|-------|
-| `--space-1` | 4px   |
-| `--space-2` | 8px   |
-| `--space-3` | 16px  |
-| `--space-4` | 24px  |
-| `--space-5` | 32px  |
-| `--space-6` | 48px  |
-| `--space-7` | 64px  |
-| `--space-8` | 96px  |
+## Tokens (`:root`, dark overrides in `[data-theme="dark"]`) — pastel palette
+| Token | Light | Use |
+|---|---|---|
+| `--agil-bg` | `#F4EFE4` | paper |
+| `--agil-text` | `#121212` | ink, borders, hard shadows |
+| `--agil-primary` | `#F8B4CB` | pink: buttons, fills |
+| `--agil-accent` | `#C93F72` | deeper pink, small text only (contrast) |
+| `--agil-secondary` | `#FFE08A` | butter: stickers, active nav, tape |
+| `--agil-mint` / `--agil-sky` | `#BDE7D0` / `#B5D6F4` | pastel blocks |
+| `--agil-lav` / `--agil-peach` | `#D3C7F3` / `#FFCDB0` | lavender: hero "IL", ticker; peach spare |
 
 ## Components
+`.btn` (+`--ghost --ink --sm`) · `.sticker` (+`--coral --mint --sky`) · `.sec-head` · `.page-head` · `.pub-card` · `.person-card` · `.ds-row` · `.gallery-item` · `.ticker`
 
-### Navbar (`.site-nav`)
-- Sticky top, `--primary` background, white text
-- Hamburger menu on mobile (≤768px)
-- Active link has white bottom border
-
-### Member Card (`.member-card`)
-- 200px wide, centered text
-- Circular avatar (150×150px) with shadow
-- Role badge with color variants: `.chair`, `.co-chair`, `.member`, `.ra`, `.intern`
-
-### Publication Card (`.pub-card`)
-- Flex layout: left thumbnail (260px), right content
-- Abstract clamped to 3 lines
-- Buttons: `.btn-primary` (green) and `.btn-outline` (bordered)
-- Stacks vertically on mobile
-
-### Project Tile (`.project-tile`)
-- Grid layout with `auto-fill, minmax(320px, 1fr)`
-- Image top, content body with tags
-
-### Timeline (`.timeline`)
-- Vertical line with dot markers
-- Date, title, description per item
-
-## Breakpoints
-
-| Name    | Max-width | Usage                        |
-|---------|-----------|------------------------------|
-| Mobile  | 576px     | Single column, small cards   |
-| Tablet  | 768px     | 2 columns, hamburger menu    |
-| Desktop | 1024px+   | Full layout, 3+ columns      |
-
-## File Structure
-
-```
-assets/css/main.css    — All styles (single file)
-assets/js/main.js      — Carousel, hamburger, utilities
-assets/images/carousel/ — Homepage carousel images
-```
+## Content stays in data
+Photos for the Pics page: `_data/gallery.yml`. News / publications / datasets / partners: `_data/*.yml`. People: `_people/*.md`.

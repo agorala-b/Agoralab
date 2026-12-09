@@ -15,7 +15,7 @@ linkedin: link_here
 order: 10
 photo: /assets/images/people/quynh_anh.png
 publications: 
-role_group: Interns
+role_group: Alumni
 scholar: link_here
 title: Nguyen Quynh Anh
 ---

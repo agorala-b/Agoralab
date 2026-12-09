@@ -109,3 +109,10 @@ git checkout main
 ### 3.3 Kiem tra trien khai
 Theo doi tab Actions tren GitHub. Khi thanh cong, trang web se duoc cap nhat tai:
 URL: https://agorala-b.github.io/Agoralab/
+
+---
+
+## 4. Giao dien (Swiss + Photocut + Naive)
+- CSS duy nhat: `assets/css/agil-swiss.css` (xem `assets/css/style-guide.md`).
+- Anh Pics: sua `_data/gallery.yml` (moi anh la 1 khoi `src` + `alt`).
+- Xem thu khong can Ruby: `pip install "python-liquid<2" markdown pyyaml` roi `python3 serve_local.py`.

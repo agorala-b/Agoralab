@@ -12,7 +12,7 @@ github: null
 job_title: Co-Chair
 layout: person
 linkedin: null
-order: 1
+order: 2
 photo: /assets/images/people/pham_phuong_thao.jpeg
 role_group: Executive Board
 scholar: null

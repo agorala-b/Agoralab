@@ -5,55 +5,29 @@ custom_js:
 - /assets/js/gallery.js
 ---
 
-<div class="agil-section" style="max-width: 1100px; margin: 0 auto; padding: 4rem 1.5rem;">
-    <h1 class="agil-section-title" style="margin-bottom: 3rem; color: var(--agil-primary);">Gallery</h1>
+<header class="page-head wrap">
+    <span class="burst" style="--s:150px;--r:8deg" aria-hidden="true">click a<br>photo!</span>
+    <span aria-hidden="true">
+        <i class="deco deco-flower" style="--s:70px;--r:-8deg;right:25%;top:2rem"></i>
+        <i class="deco deco-heart" style="--s:40px;--r:12deg;right:9%;bottom:1.2rem;--d:-2s"></i>
+        <i class="deco deco-spark deco--twinkle" style="--s:36px;right:36%;bottom:1.6rem"></i>
+        <i class="deco deco-star deco--lg" style="--s:46px;--r:-14deg;right:44%;top:3.2rem;--d:-4s"></i>
+    </span>
+    <p class="label">Index / Pics</p>
+    <h1><span class="squiggle">Pics</span></h1>
+</header>
 
-    <div class="agil-gallery-grid"
-        style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 2rem;">
-        <div class="agil-gallery-item"
-            style="cursor: pointer; overflow: hidden; border-radius: var(--agil-radius); box-shadow: var(--agil-shadow); aspect-ratio: 1; transition: transform 0.3s;"
-            onmouseover="this.style.transform='scale(1.03)';" onmouseout="this.style.transform='scale(1)';">
-            <img src="{{ '/assets/images/carousel/slide_4.jpg' | relative_url }}" alt="Lab Activity 2"
-                style="width: 100%; height: 100%; object-fit: cover;">
-        </div>
-        <div class="agil-gallery-item"
-            style="cursor: pointer; overflow: hidden; border-radius: var(--agil-radius); box-shadow: var(--agil-shadow); aspect-ratio: 1; transition: transform 0.3s;"
-            onmouseover="this.style.transform='scale(1.03)';" onmouseout="this.style.transform='scale(1)';">
-            <img src="{{ '/assets/images/carousel/slide_5.jpg' | relative_url }}" alt="Lab Activity 3"
-                style="width: 100%; height: 100%; object-fit: cover;">
-        </div>
-        <div class="agil-gallery-item"
-            style="cursor: pointer; overflow: hidden; border-radius: var(--agil-radius); box-shadow: var(--agil-shadow); aspect-ratio: 1; transition: transform 0.3s;"
-            onmouseover="this.style.transform='scale(1.03)';" onmouseout="this.style.transform='scale(1)';">
-            <img src="{{ '/assets/images/activities/497811189_122236552604072138_7929561310174641729_n.jpg' | relative_url }}"
-                alt="Lab Activity 4" style="width: 100%; height: 100%; object-fit: cover;">
-        </div>
-        <div class="agil-gallery-item"
-            style="cursor: pointer; overflow: hidden; border-radius: var(--agil-radius); box-shadow: var(--agil-shadow); aspect-ratio: 1; transition: transform 0.3s;"
-            onmouseover="this.style.transform='scale(1.03)';" onmouseout="this.style.transform='scale(1)';">
-            <img src="{{ '/assets/images/activities/497858794_122236552400072138_4671473007066612554_n.jpg' | relative_url }}"
-                alt="Lab Activity 4" style="width: 100%; height: 100%; object-fit: cover;">
-        </div>
-        <div class="agil-gallery-item"
-            style="cursor: pointer; overflow: hidden; border-radius: var(--agil-radius); box-shadow: var(--agil-shadow); aspect-ratio: 1; transition: transform 0.3s;"
-            onmouseover="this.style.transform='scale(1.03)';" onmouseout="this.style.transform='scale(1)';">
-            <img src="{{ '/assets/images/activities/498241348_122236552700072138_8278621471555118501_n.jpg' | relative_url }}"
-                alt="Lab Activity 4" style="width: 100%; height: 100%; object-fit: cover;">
-        </div>
-        <div class="agil-gallery-item"
-            style="cursor: pointer; overflow: hidden; border-radius: var(--agil-radius); box-shadow: var(--agil-shadow); aspect-ratio: 1; transition: transform 0.3s;"
-            onmouseover="this.style.transform='scale(1.03)';" onmouseout="this.style.transform='scale(1)';">
-            <img src="{{ '/assets/images/activities/568038071_122263415186072138_71603732938247018_n.jpg' | relative_url }}"
-                alt="Lab Activity 4" style="width: 100%; height: 100%; object-fit: cover;">
-        </div>
+<div class="wrap" style="padding-top:2rem">
+    <div class="gallery">
+        {% for photo in site.data.gallery %}
+        <button type="button" class="gallery-item" data-full="{{ photo.src | relative_url }}" aria-label="Open photo {{ forloop.index }}">
+            <span class="cut cut--tape"><span class="cut__paper"><img src="{{ photo.src | relative_url }}" alt="{{ photo.alt }}" loading="lazy"></span></span>
+        </button>
+        {% endfor %}
     </div>
 </div>
 
-<!-- Lightbox Modal -->
-<div id="agil-lightbox"
-    style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 2000; justify-content: center; align-items: center; padding: 2rem;">
-    <span id="agil-lightbox-close"
-        style="position: absolute; top: 20px; right: 30px; color: white; font-size: 2.5rem; font-weight: bold; cursor: pointer;">&times;</span>
-    <img id="agil-lightbox-img" src=""
-        style="max-width: 100%; max-height: 90vh; border-radius: 4px; box-shadow: 0 0 20px rgba(0,0,0,0.5);">
+<div class="lightbox" id="agil-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button type="button" class="lightbox-close" id="agil-lightbox-close" aria-label="Close">&times;</button>
+    <img id="agil-lightbox-img" src="" alt="">
 </div>

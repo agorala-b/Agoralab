@@ -8,14 +8,12 @@ document.addEventListener('DOMContentLoaded', () => {
     function toggleMenu() {
         navLinks.classList.toggle('active');
         mobileBtn.classList.toggle('active');
-        document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
-    }
+            }
 
     function closeMenu() {
         navLinks.classList.remove('active');
         mobileBtn.classList.remove('active');
-        document.body.style.overflow = '';
-    }
+            }
 
     mobileBtn.addEventListener('click', (e) => {
         e.stopPropagation();
