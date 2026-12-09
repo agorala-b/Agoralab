@@ -1,6 +1,6 @@
 /* pagination.js — client-side paging for Recent News (10 per page) */
 document.addEventListener('DOMContentLoaded', () => {
-    const perPage = 10;
+    const perPage = 6;
     const items = document.querySelectorAll('.news-item');
     const pager = document.getElementById('news-pagination');
     if (!items.length || !pager) return;

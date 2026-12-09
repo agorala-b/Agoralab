@@ -51,7 +51,7 @@ layout: default
 
             {% assign n_educations = page.educations | size %}{% if n_educations > 0 %}
             <section class="pane" style="--pc:var(--agil-sky)">
-                <button type="button" class="spine" aria-expanded="false"><span class="sp-badge"></span><span class="sp-label">Education</span><span class="sp-count">{{ n_educations }}</span></button>
+                <button type="button" class="spine" aria-expanded="false"><span class="sp-badge"></span><span class="sp-label">Education</span></button>
                 <div class="pane-body">
                     <h2>Education</h2>
                     <ul class="p-list p-time">
@@ -66,7 +66,7 @@ layout: default
 
             {% assign n_work_experience = page.work_experience | size %}{% if n_work_experience > 0 %}
             <section class="pane" style="--pc:var(--agil-mint)">
-                <button type="button" class="spine" aria-expanded="false"><span class="sp-badge"></span><span class="sp-label">Work experience</span><span class="sp-count">{{ n_work_experience }}</span></button>
+                <button type="button" class="spine" aria-expanded="false"><span class="sp-badge"></span><span class="sp-label">Work experience</span></button>
                 <div class="pane-body">
                     <h2>Work experience</h2>
                     <ul class="p-list p-time">
@@ -81,7 +81,7 @@ layout: default
 
             {% assign n_publications = page.publications | size %}{% if n_publications > 0 %}
             <section class="pane" style="--pc:var(--agil-lav)">
-                <button type="button" class="spine" aria-expanded="false"><span class="sp-badge"></span><span class="sp-label">Publications</span>{% if page.publications.first %}<span class="sp-count">{{ n_publications }}</span>{% endif %}</button>
+                <button type="button" class="spine" aria-expanded="false"><span class="sp-badge"></span><span class="sp-label">Publications</span>{% if page.publications.first %}{% endif %}</button>
                 <div class="pane-body">
                     <h2>Publications</h2>
                     {% if page.publications.first %}
@@ -99,7 +99,7 @@ layout: default
 
             {% assign n_awards = page.awards | size %}{% if n_awards > 0 %}
             <section class="pane" style="--pc:var(--agil-secondary)">
-                <button type="button" class="spine" aria-expanded="false"><span class="sp-badge"></span><span class="sp-label">Awards &amp; honors</span><span class="sp-count">{{ n_awards }}</span></button>
+                <button type="button" class="spine" aria-expanded="false"><span class="sp-badge"></span><span class="sp-label">Awards &amp; honors</span></button>
                 <div class="pane-body">
                     <h2>Awards &amp; honors</h2>
                     <ul class="p-list">
@@ -111,7 +111,7 @@ layout: default
 
             {% assign n_research_grant = page.research_grant | size %}{% if n_research_grant > 0 %}
             <section class="pane" style="--pc:var(--agil-peach)">
-                <button type="button" class="spine" aria-expanded="false"><span class="sp-badge"></span><span class="sp-label">Research grants</span><span class="sp-count">{{ n_research_grant }}</span></button>
+                <button type="button" class="spine" aria-expanded="false"><span class="sp-badge"></span><span class="sp-label">Research grants</span></button>
                 <div class="pane-body">
                     <h2>Research grants</h2>
                     <ul class="p-list">
@@ -141,6 +141,18 @@ layout: default
                 </div>
             </section>
             {% endif %}
+            </div>
+
+            <div class="facts">
+                <p class="more-title"><span class="hand">at a glance</span></p>
+                <div class="facts-grid">
+                    <div class="fact" style="--fc:var(--agil-secondary)"><span class="fact-k">Role</span><span class="fact-v">{{ page.job_title }}</span><span class="fact-s">{{ page.role_group }} at AgIL{% if page.department != "" %} · {{ page.department }}{% endif %}</span></div>
+                    {% assign fe = page.educations | first %}{% if fe %}<div class="fact" style="--fc:var(--agil-mint)"><span class="fact-k">Education</span><span class="fact-v">{{ fe.degree }}{% if fe.field %}, {{ fe.field }}{% endif %}</span><span class="fact-s">{{ fe.institution }}{% if fe.year %} · {{ fe.year }}{% endif %}</span></div>{% endif %}
+                    {% assign fa = page.awards | first %}{% assign fw = page.work_experience | first %}
+                    {% if fa %}<div class="fact fact--wide" style="--fc:var(--agil-peach)"><span class="fact-k">Highlight</span><span class="fact-v">★ {{ fa }}</span></div>
+                    {% elsif fw %}<div class="fact fact--wide" style="--fc:var(--agil-lav)"><span class="fact-k">Experience</span><span class="fact-v">{{ fw.title }}</span><span class="fact-s">{% if fw.company %}{{ fw.company }}{% elsif fw.institution %}{{ fw.institution }}{% endif %}{% if fw.year %} · {{ fw.year }}{% endif %}</span></div>
+                    {% endif %}
+                </div>
             </div>
         </div>
     </div>
