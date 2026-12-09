@@ -9,7 +9,7 @@ educations:
   year: 2024
 email: 24070527@vnu.edu.vn
 github: link_here
-job_title: UnderGraduate Student
+job_title: Ex-intern
 layout: person
 linkedin: link_here
 order: 10

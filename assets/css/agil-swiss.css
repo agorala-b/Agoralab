@@ -1046,7 +1046,7 @@ a.theme { display: block; text-decoration: none; color: #121212; }
 .bg-bar span:last-child { border-right: 0; }
 .bg-bar i { font-style: normal; font-family: var(--font-hand); font-size: 1.5rem; color: #121212; }
 .bg-list { list-style: none; margin: 1.6rem 0 0; padding: 0; display: grid; gap: .6rem; }
-.bg-list li { display: grid; grid-template-columns: 22px 1fr auto auto; gap: .8rem; align-items: center; border-bottom: 2px dashed var(--agil-border); padding-bottom: .5rem; }
+.bg-list li { display: grid; grid-template-columns: 22px 1fr auto; gap: .8rem; align-items: center; border-bottom: 2px dashed var(--agil-border); padding-bottom: .5rem; }
 .bg-dot { width: 18px; height: 18px; border: 2px solid var(--agil-border); border-radius: 50%; background: var(--c); }
 .bg-name { font-weight: 700; }
 .bg-pct { font-family: var(--font-hand); font-size: 1.5rem; }
@@ -1170,3 +1170,29 @@ a.theme { display: block; text-decoration: none; color: #121212; }
 @media (min-width: 901px) { .deck { min-height: 29.3rem; } .profile-main { margin-top: -5px; } }
 .deck .pane-body::after { width: 150px; height: 150px; right: -34px; bottom: -34px; opacity: .22; }
 .deck .pane-body { padding-bottom: 2.2rem; }
+
+/* ribbon full bleed */
+.ribbon { width: 106vw; max-width: none; margin-left: calc(50% - 53vw); margin-right: 0; }
+
+/* page header aligned with content gutter */
+.page-head.wrap { padding-left: var(--pad); padding-right: var(--pad); }
+
+/* smaller footer */
+.agil-footer { margin-top: 4rem; }
+.agil-footer .wrap { padding-top: 2.4rem; padding-bottom: 1.4rem; }
+.footer-giant { font-size: clamp(3.5rem, 11vw, 8rem); margin: 0 0 1.8rem; }
+.footer-bottom { margin-top: 1.6rem; }
+.footer-deco .burst { --s: 110px !important; top: 1.2rem !important; }
+.footer-deco .deco-flower { --s: 52px !important; top: 6rem !important; }
+.footer-deco .deco-squig { display: none; }
+.footer-deco .deco-heart { top: 6.4rem !important; }
+.footer-deco .deco-spark { top: 6.2rem !important; }
+
+/* venn 10% smaller */
+.venn { max-width: 558px; }
+@media (min-width: 901px) { .venn { max-width: 558px; } }
+@media (max-width: 900px) { .venn { max-width: 342px; } }
+
+/* Venn 10% smaller */
+@media (min-width: 901px) { .venn { max-width: 558px; } }
+@media (max-width: 900px) { .venn { max-width: 342px; } }

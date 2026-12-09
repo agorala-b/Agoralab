@@ -8,7 +8,7 @@ educations:
     institution: International School - Vietnam National University, Hanoi (VNU-IS)
     year: 2023 - Present
 email: luulinh18102005@gmail.com
-job_title: Undergraduate Researcher
+job_title: Ex-intern
 layout: person
 linkedin: https://www.linkedin.com/in/linh-l%C6%B0u-0a35533b0/
 photo: /assets/images/people/luu_linh.jpg
