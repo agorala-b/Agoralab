@@ -15,3 +15,12 @@
   size: "~50 MB"
   license: "MIT"
   download_link: "https://github.com/fiyud/IS-TPA"
+
+- art: ddi
+  name: "DDI2025"
+  description: "Preprocessed drug–drug interaction benchmark of 868,069 drug pairs spanning 178 interaction types, derived from DrugBank."
+  domain: "Biomedical AI / Drug Interaction"
+  format: "ZIP (data splits)"
+  size: "~3.8 GB"
+  license: "CC BY 4.0"
+  download_link: "https://doi.org/10.5281/zenodo.17923583"
