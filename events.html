@@ -22,9 +22,9 @@ title: Events
     <div class="event-grid">
         {% for e in events %}
         {% assign ed = e.date | date: "%Y-%m-%d" %}
-        <a href="{{ e.url | relative_url }}" class="event-card">
+        <a href="{{ e.url | relative_url }}" class="event-card{% if e.posters.size > 1 %} event-card--wide{% endif %}">
             <figure class="cut cut--tape" style="margin:0">
-                <div class="cut__paper"><img src="{{ e.poster | relative_url }}" alt="Poster: {{ e.title }}" loading="lazy"></div>
+                <div class="cut__paper{% if e.posters.size > 1 %} cut__paper--multi{% endif %}">{% for p in e.posters %}<img src="{{ p | relative_url }}" alt="Poster: {{ e.title }}" loading="lazy">{% endfor %}</div>
             </figure>
             <div class="event-card-meta">
                 <span class="label">Event {{ e.number | prepend: "0" }} · {{ e.date | date: "%b %-d, %Y" }}</span>

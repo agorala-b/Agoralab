@@ -653,6 +653,8 @@ body {
 .event-poster .cut { --rot: -2deg; }
 .event-poster .cut__paper { padding: 10px; }
 .event-poster img { height: auto; }
+.cut__paper--multi { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.event-card .cut__paper--multi { grid-template-columns: 1fr 1fr; gap: 6px; }
 .event-poster .deco { z-index: 3; }
 .event-main { grid-column: 6 / -1; min-width: 0; }
 .event-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1.25rem; }
@@ -697,6 +699,8 @@ body {
 .event-card:hover h2 { color: var(--agil-accent); }
 .event-card::after { content: ""; position: absolute; top: -14px; right: -8px; width: 40px; aspect-ratio: 1; z-index: 3; background: var(--i-spark) center / contain no-repeat; opacity: 0; transform: scale(.3) rotate(-30deg); transition: opacity .2s, transform .35s cubic-bezier(.3, 1.8, .5, 1); }
 .event-card:hover::after { opacity: 1; transform: scale(1) rotate(10deg); }
+.event-card--wide { grid-column: span 2; }
+@media (max-width: 700px) { .event-card--wide { grid-column: auto; } }
 .event-card--soon { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; min-height: 340px; text-align: center; font-size: 1.5rem; line-height: 1.1; border: 3px dashed var(--agil-border); border-radius: var(--wob); padding: 2rem; }
 .event-card--soon::after { display: none; }
 .event-desc p { margin: 0 0 1em; }

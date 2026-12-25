@@ -9,7 +9,9 @@ layout: default
     <article class="event" style="border-top:0;padding-top:1rem">
         <div class="event-poster">
             <figure class="cut cut--tape" style="margin:0">
-                <div class="cut__paper"><img src="{{ page.poster | relative_url }}" alt="Poster: {{ page.title }}, {{ page.speaker.name }}"></div>
+                <div class="cut__paper{% if page.posters.size > 1 %} cut__paper--multi{% endif %}">
+                    {% for p in page.posters %}<img src="{{ p | relative_url }}" alt="Poster: {{ page.title }}{% if page.speakers[forloop.index0] %}, {{ page.speakers[forloop.index0].name }}{% endif %}">{% endfor %}
+                </div>
             </figure>
             <i class="deco deco-star" style="--s:60px;--r:14deg;top:-22px;right:-18px" aria-hidden="true"></i>
             <i class="deco deco-heart" style="--s:40px;--r:-12deg;left:-16px;bottom:18%;--d:-3s" aria-hidden="true"></i>
@@ -32,16 +34,17 @@ layout: default
 
             <div class="event-desc">{{ content }}</div>
 
+            {% for sp in page.speakers %}
             <div class="event-speaker">
-                <span class="label">Speaker</span>
-                <h2>{{ page.speaker.title }} {{ page.speaker.name }}</h2>
+                <span class="label">Speaker{% if page.speakers.size > 1 %} {{ forloop.index }}{% endif %}</span>
+                <h2>{{ sp.title }} {{ sp.name }}</h2>
                 <ul class="p-list">
-                    {% for c in page.speaker.credentials %}<li>{{ c }}</li>{% endfor %}
+                    {% for c in sp.credentials %}<li>{{ c }}</li>{% endfor %}
                 </ul>
             </div>
 
             <div class="event-topics">
-                {% for t in page.topics %}
+                {% for t in sp.topics %}
                 <section class="topic topic--{{ forloop.index }}">
                     <span class="topic-num" aria-hidden="true">{{ forloop.index }}</span>
                     <span class="label">Topic {{ forloop.index }} · {{ t.kind }}</span>
@@ -49,14 +52,7 @@ layout: default
                 </section>
                 {% endfor %}
             </div>
-
-            <div class="event-cta">
-                {% if page.meet_link and page.meet_link != "" %}
-                <a href="{{ page.meet_link }}" target="_blank" rel="noopener" class="btn">Join on Google Meet ↗</a>
-                {% else %}
-                <span class="btn btn--disabled">Meet link is posted in the announcement comments</span>
-                {% endif %}
-            </div>
+            {% endfor %}
 
             {% if page.tagline %}
             <p class="event-tagline label">{% for w in page.tagline %}{{ w }}{% unless forloop.last %} <i>✱</i> {% endunless %}{% endfor %}</p>
